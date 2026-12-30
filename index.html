@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saundariya Chezhian | Operations and DevOps</title>
+<meta name="description" content="Portfolio of Saundariya Chezhian: Linux, Bash and DevOps projects.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Mono&display=swap');
+:root{color-scheme:light;--bg:#f3f6fb;--ink:#14213d;--soft:#4a5878;--line:#cdd7e8;--link:#1f4fd1;--log:#14213d;--logink:#e8eefc}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f172a;--ink:#e8eefc;--soft:#a9b6d3;--line:#2b3856;--link:#8fb0ff;--log:#1b2744;--logink:#e8eefc}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 'Bricolage Grotesque',system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px}
+h1{font-size:clamp(2.4rem,10vw,4.2rem);line-height:1;margin:0 0 16px;font-weight:800}
+h2{font-size:1.5rem;margin:48px 0 12px;padding-top:20px;border-top:2px solid var(--line)}
+h3{font-size:1.1rem;margin:20px 0 4px}
+p{margin:0 0 10px;max-width:62ch}
+a{color:var(--link)}
+.soft{color:var(--soft)}
+pre{background:var(--log);color:var(--logink);padding:18px;border-radius:6px;overflow-x:auto;font:13px/1.8 'IBM Plex Mono',monospace;margin:28px 0 0}
+.ok{color:#7ee2a8}.warn{color:#ffd166}.bad{color:#ff8f8f}
+ul{padding-left:20px;margin:0}
+</style>
+</head>
+<body>
+<main>
+<h1>Saundariya Chezhian</h1>
+<p>I work in mainframe operations and I’m learning Cloud and DevOps. I like finding out why a job failed and making it recover.</p>
+<p><a href="https://github.com/saundariya21">GitHub</a> &nbsp; <a href="mailto:riyasaundariya21@gmail.com">Email me</a></p>
+
+<pre aria-label="Sample output from my batch job monitor">$ ./run.sh
+jobs/backup.sh: <span class="ok">SUCCESS</span>
+jobs/report.sh: <span class="bad">FAILED - ALERT</span>
+jobs/sync.sh: <span class="warn">network error, retrying</span>
+jobs/sync.sh: <span class="ok">RECOVERED</span></pre>
+
+<h2>Projects</h2>
+<h3><a href="https://github.com/saundariya21/batch-monitor">Self-Healing Batch Job Monitor</a></h3>
+<p>Bash tool that runs simulated batch jobs, retries network failures, raises alerts for other errors and writes incident reports.</p>
+<h3><a href="https://github.com/saundariya21/health-monitor">Server Health Monitor</a></h3>
+<p>Bash script that reports disk and memory usage, warns above 80%, counts log errors and runs on a cron schedule.</p>
+<h3>Smart AI-driven OLED Wearable</h3>
+<p>ESP32 safety device for coal mines that monitors temperature, humidity and gases, with spoken alerts and LoRa updates.</p>
+<h3>Food and Shelter Assistance Platform</h3>
+<p>Java web application with a database, built with two teammates, connecting people in need with resources.</p>
+
+<h2>Skills</h2>
+<p>Linux (Ubuntu), Windows Server, Bash, Python, Java, Git, GitHub, cron, MySQL and networking fundamentals.</p>
+<p class="soft">Learning next: Docker, GitHub Actions and AWS.</p>
+
+<h2>Experience</h2>
+<h3>Assistant System Engineer, Tata Consultancy Services</h3>
+<p class="soft">December 2025 to present. Mainframe operations team.</p>
+<h3>Full Stack Developer Intern, Novitech R&amp;D</h3>
+<p class="soft">August to September 2024</p>
+<h3>Web Development Intern, DLK Technologies</h3>
+<p class="soft">December 2023 to January 2024</p>
+
+<h2>Education and certifications</h2>
+<p>B.Tech Information Technology, SRM Easwari Engineering College, 2021 to 2025, CGPA 8.68.</p>
+<ul>
+<li>Azure Fundamentals</li>
+<li>Internet of Things Foundation</li>
+<li>NPTEL: Data Analytics with Python</li>
+<li>NPTEL: Privacy and Security in Online Social Media</li>
+</ul>
+</main>
+</body>
+</html>
